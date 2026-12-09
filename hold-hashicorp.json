@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "Hold HashiCorp updates until approved on the Renovate Dashboard. HashiCorp release signing keys were stolen on 2026-12-05 (HCSEC-2026-64).",
+      "matchPackageNames": [
+        "hashicorp/**"
+      ],
+      "dependencyDashboardApproval": true,
+      "groupName": "hashicorp updates (on hold)",
+      "groupSlug": "hashicorp-on-hold"
+    }
+  ]
+}
