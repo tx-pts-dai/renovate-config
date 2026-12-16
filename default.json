@@ -11,7 +11,8 @@
     "github>tx-pts-dai/renovate-config:actions-org-migration.json",
     "github>tx-pts-dai/renovate-config:github-workflows-per-workflow-tags.json5",
     "github>tx-pts-dai/renovate-config:exclude.json",
-    "github>tx-pts-dai/renovate-config:hold-hashicorp"
+    "github>tx-pts-dai/renovate-config:hold-hashicorp",
+    "github>tx-pts-dai/renovate-config:group-terraform-cli.json"
   ],
   "branchPrefix": "renovate/",
   "timezone": "Europe/Zurich",
