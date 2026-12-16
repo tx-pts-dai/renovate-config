@@ -37,6 +37,12 @@ https://docs.renovatebot.com/modules/manager/regex/#online-regex-testing-tool-ti
 
 Renovate opens no PR for these until someone ticks the update on the repository's Renovate Dashboard. Before approving, check that the release was signed with HashiCorp's new key. Remove the preset from *default.json* once HashiCorp has rotated its keys.
 
+## Terraform CLI group
+
+*group-terraform-cli.json* gives Terraform itself its own PR, apart from providers and modules. Repositories that set `tf_verify_checksum` fail CI on a new Terraform version until its hash is listed in DND-IT/github-workflows. See [Add a version](https://github.com/DND-IT/github-workflows/blob/main/docs/getting-started/terraform-checksum.md#add-a-version).
+
+Keep this preset after *hold-hashicorp.json* in *default.json*. The last matching rule sets the group.
+
 ## Contribute
 
 Run *pre-commt run -a* before any commit

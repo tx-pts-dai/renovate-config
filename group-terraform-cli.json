@@ -1,0 +1,13 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "packageRules": [
+    {
+      "description": "Keep Terraform CLI updates out of the provider and module groups. A new version fails CI until its checksum is in DND-IT/github-workflows. Must come after hold-hashicorp and group-terraform-minor-patch.",
+      "matchPackageNames": [
+        "hashicorp/terraform"
+      ],
+      "groupName": "terraform cli",
+      "groupSlug": "terraform-cli"
+    }
+  ]
+}
